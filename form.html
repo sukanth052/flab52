@@ -1,0 +1,38 @@
+<html>
+<head>
+<title>Reg form</title>
+<style>
+  body{
+       background-image:url("image1.jfif");
+       }
+</style>
+</head>
+<body>
+<h2><i>REGESTER FORM</i></h2>
+<form>
+<h2 id="message">Welcome</h2>
+Name:
+<input type="text"id="stdname" required>
+<br><br>
+Email:
+<input type="email"id="email" required>
+<br><br>
+Password:
+<input type="password" name="password" minlength="8" required>
+<br><br>
+Address:
+<input type="letter" name="Address" min="15" max="50" required>
+<br><br>
+Phone:
+<input type="tel" pattern="[0-9]{10}" required>
+<br><br>
+<button onclick="changeText()">Click Me</button>
+</form>
+<script>
+function changeText() {
+document.getElementById("message").innerHTML="HELLO,COSTUMER";
+}
+</script>
+</body>
+</form>
+</html>
